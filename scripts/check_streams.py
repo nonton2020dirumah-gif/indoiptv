@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Verify public Indonesian FTA HLS streams and rebuild playlist.m3u + README status."""
+"""Verify public Indonesian FTA HLS streams and rebuild playlist.m3u, category playlists, and README status."""
 
 from __future__ import annotations
 
@@ -15,12 +15,20 @@ import urllib.request
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 SOURCES_PATH = ROOT / "sources.json"
 PLAYLIST_PATH = ROOT / "playlist.m3u"
+PLAYLISTS_DIR = ROOT / "playlists"
 README_PATH = ROOT / "README.md"
 
 USER_AGENT = "Mozilla/5.0 (compatible; IndoIPTV-FTA-Checker/1.0)"
 TIMEOUT_SECONDS = 8
-MIN_PASSING_STREAMS = 3
+MIN_PASSING_STREAMS = 5
 MAX_FAILURE_RATIO = 0.60
+
+CATEGORY_PLAYLISTS: dict[str, tuple[str, set[str]]] = {
+    "nasional.m3u": ("TV Nasional & Olahraga", {"TV Nasional", "Olahraga"}),
+    "berita.m3u": ("Berita", {"Berita"}),
+    "religi.m3u": ("Religi & Edukasi", {"Religi & Edukasi"}),
+    "daerah.m3u": ("TV Daerah", {"TV Daerah"}),
+}
 
 
 def fetch_bytes(url: str, limit: int = 8192) -> tuple[int, bytes]:
@@ -58,16 +66,17 @@ def verify_hls(url: str) -> tuple[bool, str]:
         return False, str(exc)[:80]
 
 
-def build_playlist(active_channels: list[dict]) -> str:
+def build_playlist(active_channels: list[dict], label: str = "Lengkap") -> str:
     lines = [
         "#EXTM3U",
-        "# Playlist FTA Publik Indonesia — diperbarui otomatis oleh nonton2020dirumah-gif/indoiptv",
-        "# Butuh lebih lengkap + web player langsung? Trial gratis 4 jam: https://indoiptv.site/trial/?utm_source=github&utm_medium=m3u&utm_campaign=indoiptv_m3u",
+        f"# Playlist FTA Publik Indonesia ({label}) — diperbarui otomatis oleh nonton2020dirumah-gif/indoiptv",
+        "# Butuh channel lebih lengkap + app Android TV (Downloader 2829641) + web player? Trial gratis 4 jam: https://indoiptv.site/trial/?utm_source=github&utm_medium=m3u&utm_campaign=indoiptv_m3u&utm_content=m3u_header",
         "",
     ]
     for ch in active_channels:
+        logo_attr = f' tvg-logo="{ch["tvg_logo"]}"' if ch.get("tvg_logo") else ""
         lines.append(
-            f'#EXTINF:-1 tvg-id="{ch["tvg_id"]}" tvg-name="{ch["name"]}" group-title="{ch["group"]}",{ch["name"]}'
+            f'#EXTINF:-1 tvg-id="{ch["tvg_id"]}" tvg-name="{ch["name"]}"{logo_attr} group-title="{ch["group"]}",{ch["name"]}'
         )
         lines.append(ch["url"])
         lines.append("")
@@ -81,7 +90,7 @@ def update_readme(active_channels: list[dict], total: int, date_wib: str) -> Non
 
     status_block = (
         "<!-- STATUS_START -->\n"
-        f"**Terakhir dicek:** `{date_wib} WIB` — **{len(active_channels)}/{total} saluran FTA publik aktif**\n"
+        f"**Terakhir dicek:** `{date_wib} WIB` — **{len(active_channels)}/{total} saluran FTA publik aktif** (dicek otomatis setiap hari)\n"
         "<!-- STATUS_END -->"
     )
     content = re.sub(
@@ -97,7 +106,7 @@ def update_readme(active_channels: list[dict], total: int, date_wib: str) -> Non
 
     list_lines = ["<!-- CHANNELS_START -->"]
     for group, names in by_group.items():
-        list_lines.append(f"- **{group}:** {', '.join(names)}")
+        list_lines.append(f"- **{group} ({len(names)}):** {', '.join(names)}")
     list_lines.append("<!-- CHANNELS_END -->")
     channels_block = "\n".join(list_lines)
 
@@ -112,7 +121,7 @@ def update_readme(active_channels: list[dict], total: int, date_wib: str) -> Non
 
 def main() -> int:
     sources = json.loads(SOURCES_PATH.read_text(encoding="utf-8"))
-    with concurrent.futures.ThreadPoolExecutor(max_workers=8) as pool:
+    with concurrent.futures.ThreadPoolExecutor(max_workers=10) as pool:
         checks = list(pool.map(lambda ch: (ch, *verify_hls(ch["url"])), sources))
 
     active = [ch for ch, ok, _ in checks if ok]
@@ -134,9 +143,17 @@ def main() -> int:
     wib_now = dt.datetime.now(dt.timezone(dt.timedelta(hours=7)))
     date_wib = wib_now.strftime("%Y-%m-%d")
 
-    PLAYLIST_PATH.write_text(build_playlist(active), encoding="utf-8")
+    PLAYLIST_PATH.write_text(build_playlist(active, "Lengkap"), encoding="utf-8")
+    PLAYLISTS_DIR.mkdir(parents=True, exist_ok=True)
+    for filename, (label, groups) in CATEGORY_PLAYLISTS.items():
+        subset = [ch for ch in active if ch["group"] in groups]
+        if subset:
+            (PLAYLISTS_DIR / filename).write_text(
+                build_playlist(subset, label), encoding="utf-8"
+            )
+
     update_readme(active, len(sources), date_wib)
-    print(f"Updated playlist.m3u ({len(active)} channels) and README.md ({date_wib} WIB).")
+    print(f"Updated playlist.m3u ({len(active)} channels), category playlists, and README.md ({date_wib} WIB).")
     return 0
 
 

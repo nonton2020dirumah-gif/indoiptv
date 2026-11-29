@@ -3,90 +3,322 @@
     "name": "TVRI Nasional",
     "group": "TV Nasional",
     "tvg_id": "TVRI.id",
+    "tvg_logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/TVRILogo2019.svg/960px-TVRILogo2019.svg.png",
     "url": "https://ott-balancer.tvri.go.id/live/eds/Nasional/hls/Nasional.m3u8"
   },
   {
     "name": "TVRI World",
     "group": "TV Nasional",
     "tvg_id": "TVRIWorld.id",
+    "tvg_logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/TVRIWorld.png/960px-TVRIWorld.png",
     "url": "https://ott-balancer.tvri.go.id/live/eds/TVRIWorld/hls/TVRIWorld.m3u8"
-  },
-  {
-    "name": "CNN Indonesia",
-    "group": "Berita",
-    "tvg_id": "CNNIndonesia.id",
-    "url": "https://video.detik.com/livecnn/smil:cnntv/playlist.m3u8"
-  },
-  {
-    "name": "CNBC Indonesia",
-    "group": "Berita",
-    "tvg_id": "CNBCIndonesia.id",
-    "url": "https://video.detik.com/livecnbc/smil:cnbctv/playlist.m3u8"
-  },
-  {
-    "name": "Metro TV",
-    "group": "Berita",
-    "tvg_id": "MetroTV.id",
-    "url": "https://edge.medcom.id/live-edge/smil:metro.smil/playlist.m3u8"
-  },
-  {
-    "name": "BTV",
-    "group": "Berita",
-    "tvg_id": "BTV.id",
-    "url": "https://lnd0t3b922.tenbytecdn.com/ta-sg1/90369cf5-6ac2-411d-b3d0-15fae10a2e2c/master.m3u8"
   },
   {
     "name": "Nusantara TV",
     "group": "TV Nasional",
     "tvg_id": "NusantaraTV.id",
+    "tvg_logo": "https://i.imgur.com/viun5hj.png",
     "url": "https://nusantaratv.siar.us/nusantaratv/live/playlist.m3u8"
   },
   {
     "name": "DAAI TV",
     "group": "TV Nasional",
     "tvg_id": "DAAITV.id",
+    "tvg_logo": "https://i.imgur.com/YC7JCHo.png",
     "url": "https://pull.daaiplus.com/live-DAAIPLUS/live-DAAIPLUS_HD.m3u8"
+  },
+  {
+    "name": "Magna Channel",
+    "group": "TV Nasional",
+    "tvg_id": "MagnaChannel.id",
+    "tvg_logo": "https://i.imgur.com/tfJo0SO.png",
+    "url": "https://edge.medcom.id/live-edge/smil:magna.smil/playlist.m3u8"
+  },
+  {
+    "name": "The Indonesia Channel",
+    "group": "TV Nasional",
+    "tvg_id": "TheIndonesiaChannel.id",
+    "tvg_logo": "https://i.imgur.com/jAAPgpV.png",
+    "url": "https://restreamer.indonusa.id:8443/d5f4ad43-1b5a-4b0f-8bef-5b37224ed221.m3u8"
+  },
+  {
+    "name": "UGTV",
+    "group": "TV Nasional",
+    "tvg_id": "UGTV.id",
+    "tvg_logo": "https://i.imgur.com/iEKDH26.png",
+    "url": "https://cdn.gunadarma.ac.id/streams/ugtv/ingestugtv.m3u8"
+  },
+  {
+    "name": "TVRI Sport",
+    "group": "Olahraga",
+    "tvg_id": "TVRISport.id",
+    "tvg_logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/TVRI_Sport_2022.svg/960px-TVRI_Sport_2022.svg.png",
+    "url": "https://ott-balancer.tvri.go.id/live/eds/SportHD/hls/SportHD.m3u8"
+  },
+  {
+    "name": "CNN Indonesia",
+    "group": "Berita",
+    "tvg_id": "CNNIndonesia.id",
+    "tvg_logo": "https://i.imgur.com/l0JyOrm.png",
+    "url": "https://video.detik.com/livecnn/smil:cnntv/playlist.m3u8"
+  },
+  {
+    "name": "CNBC Indonesia",
+    "group": "Berita",
+    "tvg_id": "CNBCIndonesia.id",
+    "tvg_logo": "https://upload.wikimedia.org/wikipedia/commons/5/51/CNBC_Indonesia_2025.svg",
+    "url": "https://video.detik.com/livecnbc/smil:cnbctv/playlist.m3u8"
+  },
+  {
+    "name": "Metro TV",
+    "group": "Berita",
+    "tvg_id": "MetroTV.id",
+    "tvg_logo": "https://i.imgur.com/QnU70NI.png",
+    "url": "https://edge.medcom.id/live-edge/smil:metro.smil/playlist.m3u8"
+  },
+  {
+    "name": "BTV",
+    "group": "Berita",
+    "tvg_id": "BTV.id",
+    "tvg_logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/BTV_%28Indonesia%29_logo_%282025%29.svg/960px-BTV_%28Indonesia%29_logo_%282025%29.svg.png",
+    "url": "https://lnd0t3b922.tenbytecdn.com/ta-sg1/90369cf5-6ac2-411d-b3d0-15fae10a2e2c/master.m3u8"
+  },
+  {
+    "name": "TV Mu",
+    "group": "Religi & Edukasi",
+    "tvg_id": "TVMu.id",
+    "tvg_logo": "https://upload.wikimedia.org/wikipedia/id/d/d0/TvMu.png",
+    "url": "https://e.siar.us/live/tvmu.m3u8"
+  },
+  {
+    "name": "TV9 Nusantara",
+    "group": "Religi & Edukasi",
+    "tvg_id": "TV9Nusantara.id",
+    "tvg_logo": "https://upload.wikimedia.org/wikipedia/id/e/ed/TV9_Nusantara.png",
+    "url": "https://5bf7b725107e5.streamlock.net/tv9/tv9/playlist.m3u8"
+  },
+  {
+    "name": "MQTV",
+    "group": "Religi & Edukasi",
+    "tvg_id": "MQTV.id",
+    "tvg_logo": "https://i.imgur.com/d8dQo6E.png",
+    "url": "https://5bf7b725107e5.streamlock.net/mqtv/mqtv/playlist.m3u8"
+  },
+  {
+    "name": "Ahsan TV",
+    "group": "Religi & Edukasi",
+    "tvg_id": "AhsanTV.id",
+    "tvg_logo": "https://i.imgur.com/dZdUbYd.png",
+    "url": "https://5bf7b725107e5.streamlock.net/ahsantv/ahsantv/playlist.m3u8"
+  },
+  {
+    "name": "Madani TV",
+    "group": "Religi & Edukasi",
+    "tvg_id": "MadaniTV.id",
+    "tvg_logo": "https://i.imgur.com/8aonQ0v.png",
+    "url": "https://stream.asianastream.com/madani/madanitv.smil/playlist.m3u8"
   },
   {
     "name": "TVRI Jakarta",
     "group": "TV Daerah",
     "tvg_id": "TVRIJakarta.id",
+    "tvg_logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/TVRILogo2019.svg/960px-TVRILogo2019.svg.png",
     "url": "https://ott-balancer.tvri.go.id/live/eds/DKI/hls/DKI.m3u8"
   },
   {
     "name": "TVRI Jawa Barat",
     "group": "TV Daerah",
     "tvg_id": "TVRIJabar.id",
+    "tvg_logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/TVRILogo2019.svg/960px-TVRILogo2019.svg.png",
     "url": "https://ott-balancer.tvri.go.id/live/eds/Jabar/hls/Jabar.m3u8"
   },
   {
     "name": "TVRI Jawa Tengah",
     "group": "TV Daerah",
     "tvg_id": "TVRIJateng.id",
+    "tvg_logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/TVRILogo2019.svg/960px-TVRILogo2019.svg.png",
     "url": "https://ott-balancer.tvri.go.id/live/eds/Jateng/hls/Jateng.m3u8"
   },
   {
     "name": "TVRI Jawa Timur",
     "group": "TV Daerah",
     "tvg_id": "TVRIJatim.id",
+    "tvg_logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/TVRILogo2019.svg/960px-TVRILogo2019.svg.png",
     "url": "https://ott-balancer.tvri.go.id/live/eds/Jatim/hls/Jatim.m3u8"
   },
   {
     "name": "TVRI Yogyakarta",
     "group": "TV Daerah",
     "tvg_id": "TVRIYogyakarta.id",
+    "tvg_logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/TVRILogo2019.svg/960px-TVRILogo2019.svg.png",
     "url": "https://ott-balancer.tvri.go.id/live/eds/Jogjakarta/hls/Jogjakarta.m3u8"
   },
   {
     "name": "TVRI Bali",
     "group": "TV Daerah",
     "tvg_id": "TVRIBali.id",
+    "tvg_logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/TVRILogo2019.svg/960px-TVRILogo2019.svg.png",
     "url": "https://ott-balancer.tvri.go.id/live/eds/Bali/hls/Bali.m3u8"
   },
   {
     "name": "TVRI Sumatera Utara",
     "group": "TV Daerah",
     "tvg_id": "TVRISumut.id",
+    "tvg_logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/TVRILogo2019.svg/960px-TVRILogo2019.svg.png",
     "url": "https://ott-balancer.tvri.go.id/live/eds/Sumut/hls/Sumut.m3u8"
+  },
+  {
+    "name": "TVRI Sumatera Barat",
+    "group": "TV Daerah",
+    "tvg_id": "TVRISumbar.id",
+    "tvg_logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/TVRILogo2019.svg/960px-TVRILogo2019.svg.png",
+    "url": "https://ott-balancer.tvri.go.id/live/eds/Sumbar/hls/Sumbar.m3u8"
+  },
+  {
+    "name": "TVRI Sumatera Selatan",
+    "group": "TV Daerah",
+    "tvg_id": "TVRISumsel.id",
+    "tvg_logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/TVRILogo2019.svg/960px-TVRILogo2019.svg.png",
+    "url": "https://ott-balancer.tvri.go.id/live/eds/Sumsel/hls/Sumsel.m3u8"
+  },
+  {
+    "name": "TVRI Aceh",
+    "group": "TV Daerah",
+    "tvg_id": "TVRIAceh.id",
+    "tvg_logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/TVRILogo2019.svg/960px-TVRILogo2019.svg.png",
+    "url": "https://ott-balancer.tvri.go.id/live/eds/Aceh/hls/Aceh.m3u8"
+  },
+  {
+    "name": "TVRI Riau",
+    "group": "TV Daerah",
+    "tvg_id": "TVRIRiau.id",
+    "tvg_logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/TVRILogo2019.svg/960px-TVRILogo2019.svg.png",
+    "url": "https://ott-balancer.tvri.go.id/live/eds/Riau/hls/Riau.m3u8"
+  },
+  {
+    "name": "TVRI Lampung",
+    "group": "TV Daerah",
+    "tvg_id": "TVRILampung.id",
+    "tvg_logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/TVRILogo2019.svg/960px-TVRILogo2019.svg.png",
+    "url": "https://ott-balancer.tvri.go.id/live/eds/Lampung/hls/Lampung.m3u8"
+  },
+  {
+    "name": "TVRI Jambi",
+    "group": "TV Daerah",
+    "tvg_id": "TVRIJambi.id",
+    "tvg_logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/TVRILogo2019.svg/960px-TVRILogo2019.svg.png",
+    "url": "https://ott-balancer.tvri.go.id/live/eds/Jambi/hls/Jambi.m3u8"
+  },
+  {
+    "name": "TVRI Bangka Belitung",
+    "group": "TV Daerah",
+    "tvg_id": "TVRIBabel.id",
+    "tvg_logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/TVRILogo2019.svg/960px-TVRILogo2019.svg.png",
+    "url": "https://ott-balancer.tvri.go.id/live/eds/Babel/hls/Babel.m3u8"
+  },
+  {
+    "name": "TVRI Bengkulu",
+    "group": "TV Daerah",
+    "tvg_id": "TVRIBengkulu.id",
+    "tvg_logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/TVRILogo2019.svg/960px-TVRILogo2019.svg.png",
+    "url": "https://ott-balancer.tvri.go.id/live/eds/Bengkulu/hls/Bengkulu.m3u8"
+  },
+  {
+    "name": "TVRI Kalimantan Barat",
+    "group": "TV Daerah",
+    "tvg_id": "TVRIKalbar.id",
+    "tvg_logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/TVRILogo2019.svg/960px-TVRILogo2019.svg.png",
+    "url": "https://ott-balancer.tvri.go.id/live/eds/Kalbar/hls/Kalbar.m3u8"
+  },
+  {
+    "name": "TVRI Kalimantan Selatan",
+    "group": "TV Daerah",
+    "tvg_id": "TVRIKalsel.id",
+    "tvg_logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/TVRILogo2019.svg/960px-TVRILogo2019.svg.png",
+    "url": "https://ott-balancer.tvri.go.id/live/eds/Kalsel/hls/Kalsel.m3u8"
+  },
+  {
+    "name": "TVRI Kalimantan Tengah",
+    "group": "TV Daerah",
+    "tvg_id": "TVRIKalteng.id",
+    "tvg_logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/TVRILogo2019.svg/960px-TVRILogo2019.svg.png",
+    "url": "https://ott-balancer.tvri.go.id/live/eds/Kalteng/hls/Kalteng.m3u8"
+  },
+  {
+    "name": "TVRI Kalimantan Timur",
+    "group": "TV Daerah",
+    "tvg_id": "TVRIKaltim.id",
+    "tvg_logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/TVRILogo2019.svg/960px-TVRILogo2019.svg.png",
+    "url": "https://ott-balancer.tvri.go.id/live/eds/Kaltim/hls/Kaltim.m3u8"
+  },
+  {
+    "name": "TVRI Sulawesi Selatan",
+    "group": "TV Daerah",
+    "tvg_id": "TVRISulsel.id",
+    "tvg_logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/TVRILogo2019.svg/960px-TVRILogo2019.svg.png",
+    "url": "https://ott-balancer.tvri.go.id/live/eds/Sulsel/hls/Sulsel.m3u8"
+  },
+  {
+    "name": "TVRI Sulawesi Utara",
+    "group": "TV Daerah",
+    "tvg_id": "TVRISulut.id",
+    "tvg_logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/TVRILogo2019.svg/960px-TVRILogo2019.svg.png",
+    "url": "https://ott-balancer.tvri.go.id/live/eds/Sulut/hls/Sulut.m3u8"
+  },
+  {
+    "name": "TVRI NTB",
+    "group": "TV Daerah",
+    "tvg_id": "TVRINTB.id",
+    "tvg_logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/TVRILogo2019.svg/960px-TVRILogo2019.svg.png",
+    "url": "https://ott-balancer.tvri.go.id/live/eds/NTB/hls/NTB.m3u8"
+  },
+  {
+    "name": "TVRI Papua",
+    "group": "TV Daerah",
+    "tvg_id": "TVRIPapua.id",
+    "tvg_logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/TVRILogo2019.svg/960px-TVRILogo2019.svg.png",
+    "url": "https://ott-balancer.tvri.go.id/live/eds/Papua/hls/Papua.m3u8"
+  },
+  {
+    "name": "Banten TV",
+    "group": "TV Daerah",
+    "tvg_id": "BantenTV.id",
+    "tvg_logo": "https://i.imgur.com/tbtF40p.png",
+    "url": "https://5bf7b725107e5.streamlock.net/bantentv/bantentv/playlist.m3u8"
+  },
+  {
+    "name": "Banyumas TV",
+    "group": "TV Daerah",
+    "tvg_id": "BMSTV.id",
+    "tvg_logo": "https://i.imgur.com/snMxng5.png",
+    "url": "https://5bf7b725107e5.streamlock.net/bmstv/bmstv/playlist.m3u8"
+  },
+  {
+    "name": "Dhoho TV",
+    "group": "TV Daerah",
+    "tvg_id": "DhohoTV.id",
+    "tvg_logo": "https://i.imgur.com/4Khyyfh.png",
+    "url": "https://dhohotv.siar.us/dhohotv/live/playlist.m3u8"
+  },
+  {
+    "name": "Banjar TV",
+    "group": "TV Daerah",
+    "tvg_id": "BanjarTV.id",
+    "tvg_logo": "https://i.imgur.com/TA76a10.png",
+    "url": "https://banjartv.siar.us/banjartv/live/playlist.m3u8"
+  },
+  {
+    "name": "Duta TV",
+    "group": "TV Daerah",
+    "tvg_id": "DutaTV.id",
+    "tvg_logo": "https://i.imgur.com/B4JW54M.png",
+    "url": "https://dutatv.siar.us/dutatv/live/playlist.m3u8"
+  },
+  {
+    "name": "Jambi TV",
+    "group": "TV Daerah",
+    "tvg_id": "JambiTV.id",
+    "tvg_logo": "https://static.wikia.nocookie.net/logopedia/images/1/15/Jambi_TV.png",
+    "url": "https://jambitv.globaldigitalcore.com/hls/sah5tu7Eiveepohyieyie3OoteL2anga.m3u8"
   }
 ]

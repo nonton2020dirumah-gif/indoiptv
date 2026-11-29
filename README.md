@@ -3,7 +3,7 @@
 Repository ini berisi **playlist M3U siaran TV digital Indonesia yang tersedia secara gratis dan publik (Free-to-Air / FTA)**, dicek secara berkala, beserta panduan singkat cara membuka playlist M3U di Smart TV, Android TV Box, HP, dan PC.
 
 <!-- STATUS_START -->
-**Terakhir dicek:** `2026-11-22 WIB` — **15/15 saluran FTA publik aktif**
+**Terakhir dicek:** `2026-11-29 WIB` — **13/15 saluran FTA publik aktif**
 <!-- STATUS_END -->
 
 ---
@@ -19,7 +19,7 @@ https://raw.githubusercontent.com/nonton2020dirumah-gif/indoiptv/main/playlist.m
 ### Daftar Saluran Aktif di Playlist Ini
 <!-- CHANNELS_START -->
 - **TV Nasional:** TVRI Nasional, TVRI World, Nusantara TV, DAAI TV
-- **Berita:** CNN Indonesia, CNBC Indonesia, Metro TV, BTV
+- **Berita:** Metro TV, BTV
 - **TV Daerah:** TVRI Jakarta, TVRI Jawa Barat, TVRI Jawa Tengah, TVRI Jawa Timur, TVRI Yogyakarta, TVRI Bali, TVRI Sumatera Utara
 <!-- CHANNELS_END -->
 

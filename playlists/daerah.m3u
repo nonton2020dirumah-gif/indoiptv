@@ -71,9 +71,6 @@ https://ott-balancer.tvri.go.id/live/eds/NTB/hls/NTB.m3u8
 #EXTINF:-1 tvg-id="TVRIPapua.id" tvg-name="TVRI Papua" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/TVRILogo2019.svg/960px-TVRILogo2019.svg.png" group-title="TV Daerah",TVRI Papua
 https://ott-balancer.tvri.go.id/live/eds/Papua/hls/Papua.m3u8
 
-#EXTINF:-1 tvg-id="BantenTV.id" tvg-name="Banten TV" tvg-logo="https://i.imgur.com/tbtF40p.png" group-title="TV Daerah",Banten TV
-https://5bf7b725107e5.streamlock.net/bantentv/bantentv/playlist.m3u8
-
 #EXTINF:-1 tvg-id="BMSTV.id" tvg-name="Banyumas TV" tvg-logo="https://i.imgur.com/snMxng5.png" group-title="TV Daerah",Banyumas TV
 https://5bf7b725107e5.streamlock.net/bmstv/bmstv/playlist.m3u8
 

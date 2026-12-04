@@ -3,7 +3,7 @@
 Repository ini berisi **playlist M3U siaran TV digital Indonesia yang tersedia secara gratis dan publik (Free-to-Air / FTA)**, lengkap dengan logo saluran (`tvg-logo`), dicek otomatis setiap hari, beserta panduan cara pasang di Smart TV, Android TV Box / STB, HP, dan PC.
 
 <!-- STATUS_START -->
-**Terakhir dicek:** `2026-12-03 WIB` — **42/46 saluran FTA publik aktif** (dicek otomatis setiap hari)
+**Terakhir dicek:** `2026-12-04 WIB` — **42/46 saluran FTA publik aktif** (dicek otomatis setiap hari)
 <!-- STATUS_END -->
 
 ---

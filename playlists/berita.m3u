@@ -2,8 +2,5 @@
 # Playlist FTA Publik Indonesia (Berita) — diperbarui otomatis oleh nonton2020dirumah-gif/indoiptv
 # Butuh channel lebih lengkap + app Android TV (Downloader 2829641) + web player? Trial gratis 4 jam: https://indoiptv.site/trial/?utm_source=github&utm_medium=m3u&utm_campaign=indoiptv_m3u&utm_content=m3u_header
 
-#EXTINF:-1 tvg-id="MetroTV.id" tvg-name="Metro TV" tvg-logo="https://i.imgur.com/QnU70NI.png" group-title="Berita",Metro TV
-https://edge.medcom.id/live-edge/smil:metro.smil/playlist.m3u8
-
 #EXTINF:-1 tvg-id="BTV.id" tvg-name="BTV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/BTV_%28Indonesia%29_logo_%282025%29.svg/960px-BTV_%28Indonesia%29_logo_%282025%29.svg.png" group-title="Berita",BTV
 https://lnd0t3b922.tenbytecdn.com/ta-sg1/90369cf5-6ac2-411d-b3d0-15fae10a2e2c/master.m3u8

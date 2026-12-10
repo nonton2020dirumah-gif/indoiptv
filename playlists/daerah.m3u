@@ -77,6 +77,9 @@ https://5bf7b725107e5.streamlock.net/bantentv/bantentv/playlist.m3u8
 #EXTINF:-1 tvg-id="BMSTV.id" tvg-name="Banyumas TV" tvg-logo="https://i.imgur.com/snMxng5.png" group-title="TV Daerah",Banyumas TV
 https://5bf7b725107e5.streamlock.net/bmstv/bmstv/playlist.m3u8
 
+#EXTINF:-1 tvg-id="DhohoTV.id" tvg-name="Dhoho TV" tvg-logo="https://i.imgur.com/4Khyyfh.png" group-title="TV Daerah",Dhoho TV
+https://dhohotv.siar.us/dhohotv/live/playlist.m3u8
+
 #EXTINF:-1 tvg-id="BanjarTV.id" tvg-name="Banjar TV" tvg-logo="https://i.imgur.com/TA76a10.png" group-title="TV Daerah",Banjar TV
 https://banjartv.siar.us/banjartv/live/playlist.m3u8
 

@@ -2,9 +2,6 @@
 # Playlist FTA Publik Indonesia (Religi & Edukasi) — diperbarui otomatis oleh nonton2020dirumah-gif/indoiptv
 # Butuh channel lebih lengkap + app Android TV (Downloader 2829641) + web player? Trial gratis 4 jam: https://indoiptv.site/trial/?utm_source=github&utm_medium=m3u&utm_campaign=indoiptv_m3u&utm_content=m3u_header
 
-#EXTINF:-1 tvg-id="TVMu.id" tvg-name="TV Mu" tvg-logo="https://upload.wikimedia.org/wikipedia/id/d/d0/TvMu.png" group-title="Religi & Edukasi",TV Mu
-https://e.siar.us/live/tvmu.m3u8
-
 #EXTINF:-1 tvg-id="TV9Nusantara.id" tvg-name="TV9 Nusantara" tvg-logo="https://upload.wikimedia.org/wikipedia/id/e/ed/TV9_Nusantara.png" group-title="Religi & Edukasi",TV9 Nusantara
 https://5bf7b725107e5.streamlock.net/tv9/tv9/playlist.m3u8
 
@@ -13,6 +10,3 @@ https://5bf7b725107e5.streamlock.net/mqtv/mqtv/playlist.m3u8
 
 #EXTINF:-1 tvg-id="AhsanTV.id" tvg-name="Ahsan TV" tvg-logo="https://i.imgur.com/dZdUbYd.png" group-title="Religi & Edukasi",Ahsan TV
 https://5bf7b725107e5.streamlock.net/ahsantv/ahsantv/playlist.m3u8
-
-#EXTINF:-1 tvg-id="MadaniTV.id" tvg-name="Madani TV" tvg-logo="https://i.imgur.com/8aonQ0v.png" group-title="Religi & Edukasi",Madani TV
-https://stream.asianastream.com/madani/madanitv.smil/playlist.m3u8

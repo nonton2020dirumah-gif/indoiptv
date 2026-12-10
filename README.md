@@ -3,7 +3,7 @@
 Repository ini berisi **playlist M3U siaran TV digital Indonesia yang tersedia secara gratis dan publik (Free-to-Air / FTA)**, lengkap dengan logo saluran (`tvg-logo`), dicek otomatis setiap hari, beserta panduan cara pasang di Smart TV, Android TV Box / STB, HP, dan PC.
 
 <!-- STATUS_START -->
-**Terakhir dicek:** `2026-12-09 WIB` — **40/46 saluran FTA publik aktif** (dicek otomatis setiap hari)
+**Terakhir dicek:** `2026-12-10 WIB` — **39/46 saluran FTA publik aktif** (dicek otomatis setiap hari)
 <!-- STATUS_END -->
 
 ---
@@ -27,11 +27,11 @@ https://raw.githubusercontent.com/nonton2020dirumah-gif/indoiptv/main/playlist.m
 
 ### Daftar Saluran Aktif di Playlist Ini
 <!-- CHANNELS_START -->
-- **TV Nasional (6):** TVRI Nasional, TVRI World, DAAI TV, Magna Channel, The Indonesia Channel, UGTV
+- **TV Nasional (6):** TVRI Nasional, TVRI World, Nusantara TV, DAAI TV, Magna Channel, The Indonesia Channel
 - **Olahraga (1):** TVRI Sport
 - **Berita (1):** BTV
-- **Religi & Edukasi (5):** TV Mu, TV9 Nusantara, MQTV, Ahsan TV, Madani TV
-- **TV Daerah (27):** TVRI Jakarta, TVRI Jawa Barat, TVRI Jawa Tengah, TVRI Jawa Timur, TVRI Yogyakarta, TVRI Bali, TVRI Sumatera Utara, TVRI Sumatera Barat, TVRI Sumatera Selatan, TVRI Aceh, TVRI Riau, TVRI Lampung, TVRI Jambi, TVRI Bangka Belitung, TVRI Bengkulu, TVRI Kalimantan Barat, TVRI Kalimantan Selatan, TVRI Kalimantan Tengah, TVRI Kalimantan Timur, TVRI Sulawesi Selatan, TVRI Sulawesi Utara, TVRI NTB, TVRI Papua, Banten TV, Banyumas TV, Banjar TV, Jambi TV
+- **Religi & Edukasi (3):** TV9 Nusantara, MQTV, Ahsan TV
+- **TV Daerah (28):** TVRI Jakarta, TVRI Jawa Barat, TVRI Jawa Tengah, TVRI Jawa Timur, TVRI Yogyakarta, TVRI Bali, TVRI Sumatera Utara, TVRI Sumatera Barat, TVRI Sumatera Selatan, TVRI Aceh, TVRI Riau, TVRI Lampung, TVRI Jambi, TVRI Bangka Belitung, TVRI Bengkulu, TVRI Kalimantan Barat, TVRI Kalimantan Selatan, TVRI Kalimantan Tengah, TVRI Kalimantan Timur, TVRI Sulawesi Selatan, TVRI Sulawesi Utara, TVRI NTB, TVRI Papua, Banten TV, Banyumas TV, Dhoho TV, Banjar TV, Jambi TV
 <!-- CHANNELS_END -->
 
 *Catatan: Ketersediaan stream FTA publik bergantung pada server resmi masing-masing stasiun TV dan dapat berubah sewaktu-waktu. Mau cek link M3U sendiri apakah masih aktif? Gunakan tool gratis **[Cek M3U Online](https://indoiptv.site/cek-m3u/?utm_source=github&utm_medium=repo&utm_campaign=indoiptv_m3u&utm_content=readme_cekm3u)**.*

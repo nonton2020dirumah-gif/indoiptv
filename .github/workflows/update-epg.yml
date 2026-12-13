@@ -1,0 +1,73 @@
+name: Update Indonesian XMLTV EPG
+
+on:
+  schedule:
+    # Jalan harian pukul 00:15 UTC (07:15 WIB)
+    - cron: "15 0 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build-epg:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Shallow clone iptv-org/epg
+        run: |
+          git clone --depth 1 -b master https://github.com/iptv-org/epg.git upstream-epg
+          cd upstream-epg
+          npm ci --ignore-scripts --no-audit --no-fund
+          npm run api:load
+
+      - name: Build curated Indonesia channels list
+        run: node scripts/build-channels.mjs upstream-epg indonesia.channels.xml
+
+      - name: Grab 3-day XMLTV & compress to epg-id.xml.gz
+        run: |
+          cd upstream-epg
+          npm run grab --- \
+            --channels=../indonesia.channels.xml \
+            --days=3 \
+            --timeout=10000 \
+            --maxConnections=10 \
+            --output=../epg-id.xml \
+            --gzip=../epg-id.xml.gz
+
+      - name: Validate output size (< 5 MB) and channel/programme integrity
+        run: |
+          test -s epg-id.xml
+          test -s epg-id.xml.gz
+          GZ_BYTES=$(wc -c < epg-id.xml.gz)
+          echo "epg-id.xml.gz size: ${GZ_BYTES} bytes"
+          test "$GZ_BYTES" -lt 5242880
+          CHANNELS=$(grep -c '<channel ' epg-id.xml)
+          PROGRAMMES=$(grep -c '<programme ' epg-id.xml)
+          EMPTY_IDS=$(grep -c 'channel id=""' epg-id.xml || true)
+          echo "Channels: $CHANNELS | Programmes: $PROGRAMMES | Empty IDs: $EMPTY_IDS"
+          test "$CHANNELS" -ge 50
+          test "$PROGRAMMES" -ge 500
+          test "$EMPTY_IDS" -eq 0
+
+      - name: Clean temporary files & commit epg-id.xml.gz
+        run: |
+          rm -rf upstream-epg indonesia.channels.xml epg-id.xml
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add epg-id.xml.gz
+          if git diff --cached --quiet; then
+            echo "No EPG changes to commit."
+            exit 0
+          fi
+          git commit -m "chore(epg): update epg-id.xml.gz ($(date -u +%Y-%m-%d))"
+          git push

@@ -38,6 +38,19 @@ https://raw.githubusercontent.com/nonton2020dirumah-gif/indoiptv/main/playlist.m
 
 ---
 
+## Link EPG XMLTV Indonesia Gratis
+
+Butuh jadwal acara TV (EPG) untuk **TiviMate**, **OTT Navigator**, atau **Televizo**? Tempelkan URL XMLTV berikut (diperbarui otomatis setiap hari):
+
+```text
+https://raw.githubusercontent.com/nonton2020dirumah-gif/indoiptv/main/epg-id.xml.gz
+```
+
+- Panduan pasang EPG & pengaturan offset waktu WIB (`+07:00`): **[indoiptv.site/epg-indonesia](https://indoiptv.site/epg-indonesia/?utm_source=github&utm_medium=repo&utm_campaign=indoiptv_epg)**
+- Konverter Xtream ↔ M3U & filter grup playlist (100% di browser): **[indoiptv.site/xtream-ke-m3u](https://indoiptv.site/xtream-ke-m3u/?utm_source=github&utm_medium=repo&utm_campaign=indoiptv_tools)**
+
+---
+
 ## Butuh Channel Lebih Lengkap & Praktis Tanpa Gonta-Ganti Link?
 
 Jika Anda ingin siaran TV lokal swasta, olahraga, film, dan serial dalam satu akun yang stabil tanpa repot mencari link M3U yang sering mati, coba **IndoIPTV**:
